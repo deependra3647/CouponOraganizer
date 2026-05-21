@@ -82,8 +82,8 @@
                 @if($coupon->estimatedSavings() > 0)
                     <div class="mb-4 p-3 rounded" style="background:var(--dco-accent-soft);">
                         <label class="dco-label mb-1">Potential Savings</label>
-                        <p class="mb-0 fs-4 fw-bold" style="color:var(--dco-teal);">${{ number_format($coupon->estimatedSavings(), 2) }}</p>
-                        <small class="text-muted">Based on ${{ number_format($coupon->estimated_value, 2) }} cart × {{ (int) $coupon->discount_percentage }}% off</small>
+                        <p class="mb-0 fs-4 fw-bold" style="color:var(--dco-teal);">₹{{ number_format($coupon->estimatedSavings(), 2) }}</p>
+                        <small class="text-muted">Based on ₹{{ number_format($coupon->estimated_value, 2) }} cart × {{ (int) $coupon->discount_percentage }}% off</small>
                     </div>
                 @endif
 

@@ -14,8 +14,13 @@
             <input type="email" id="email" name="email" class="dco-input" value="{{ old('email') }}" required autofocus>
         </div>
         <div class="dco-form-group">
-            <label class="dco-label" for="password">Password</label>
-            <input type="password" id="password" name="password" class="dco-input" required>
+            <div class="d-flex justify-content-between align-items-center">
+                <label class="dco-label mb-0" for="password">Password</label>
+                <a href="{{ route('password.request') }}" style="font-size:0.8rem;color:var(--dco-accent);font-weight:600;">
+                    Forgot Password?
+                </a>
+            </div>
+            <input type="password" id="password" name="password" class="dco-input mt-1" required>
         </div>
         <div class="form-check mb-3">
             <input type="checkbox" name="remember" id="remember" class="form-check-input" {{ old('remember') ? 'checked' : '' }}>

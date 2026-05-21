@@ -21,7 +21,7 @@
 <div class="dco-vault-hero">
     <div style="position:relative;z-index:1;">
         <div class="dco-vault-label"><i class="bi bi-safe2-fill"></i> Savings Vault — Total Potential</div>
-        <div class="dco-vault-amount">$<span data-count-up="{{ number_format($totalSavings, 2, '.', '') }}">0</span></div>
+        <div class="dco-vault-amount">₹<span data-count-up="{{ number_format($totalSavings, 2, '.', '') }}">0</span></div>
         <p class="mb-0 opacity-75" style="font-size:0.9rem;">Estimated savings from active coupons with cart values set</p>
         <div class="dco-vault-meta">
             <span><i class="bi bi-stars"></i> Avg Deal Score: <strong>{{ $avgDealScore }}</strong></span>
@@ -42,7 +42,7 @@
         <h3 class="mb-1" style="font-family:var(--dco-display);font-size:1.15rem;">{{ $bestPick->title }}</h3>
         <p class="mb-0 text-muted" style="font-size:0.85rem;">{{ $bestPick->brand }} · {{ $bestPick->dealScoreLabel() }} · {{ $bestPick->daysRemaining() }}d left</p>
         @if($bestPick->estimatedSavings() > 0)
-            <p class="mb-0 mt-1" style="font-size:0.8rem;color:var(--dco-teal);font-weight:600;">Save ~${{ number_format($bestPick->estimatedSavings(), 2) }}</p>
+            <p class="mb-0 mt-1" style="font-size:0.8rem;color:var(--dco-teal);font-weight:600;">Save ~₹{{ number_format($bestPick->estimatedSavings(), 2) }}</p>
         @endif
     </div>
     <i class="bi bi-chevron-right fs-4 text-muted"></i>
@@ -157,7 +157,7 @@
                             <div class="dco-savings-bar-track">
                                 <div class="dco-savings-bar-fill" style="width:{{ ($amount / $maxSave) * 100 }}%;"></div>
                             </div>
-                            <span style="font-weight:600;min-width:48px;">${{ number_format($amount, 0) }}</span>
+                            <span style="font-weight:600;min-width:48px;">₹{{ number_format($amount, 0) }}</span>
                         </div>
                     @endforeach
                 </div>

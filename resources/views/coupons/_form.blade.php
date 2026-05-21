@@ -48,7 +48,7 @@
 
 <div class="dco-form-row">
     <div class="dco-form-group">
-        <label class="dco-label" for="estimated_value">Estimated cart value ($)</label>
+        <label class="dco-label" for="estimated_value">Estimated cart value (₹)</label>
         <input type="number" id="estimated_value" name="estimated_value" class="dco-input" min="0" step="0.01"
                value="{{ old('estimated_value', $coupon->estimated_value ?? '') }}"
                placeholder="e.g. 100 — powers Savings Vault">

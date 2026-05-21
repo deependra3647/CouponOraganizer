@@ -20,14 +20,14 @@
     <div class="col-md-4">
         <div class="dco-stat-card stat-active">
             <div class="dco-stat-icon" style="background:rgba(13,148,136,0.15);color:var(--dco-teal);"><i class="bi bi-piggy-bank-fill"></i></div>
-            <div class="dco-stat-value">${{ number_format($potentialSavings, 0) }}</div>
+            <div class="dco-stat-value">₹{{ number_format($potentialSavings, 0) }}</div>
             <div class="dco-stat-label">Potential Savings</div>
         </div>
     </div>
     <div class="col-md-4">
         <div class="dco-stat-card stat-total">
             <div class="dco-stat-icon" style="background:var(--dco-accent-soft);color:var(--dco-accent);"><i class="bi bi-bag-check-fill"></i></div>
-            <div class="dco-stat-value">${{ number_format($totalSaved, 0) }}</div>
+            <div class="dco-stat-value">₹{{ number_format($totalSaved, 0) }}</div>
             <div class="dco-stat-label">Recorded from Used Coupons</div>
         </div>
     </div>
@@ -82,7 +82,7 @@
                                 </div>
                                 <span style="font-size:0.75rem;font-weight:600;">{{ $data['avg_score'] }} pts</span>
                             </div>
-                            <small class="text-muted d-block mb-2" style="margin-top:-0.35rem;margin-left:98px;">{{ $data['count'] }} coupons · ${{ number_format($data['savings'], 0) }} savings</small>
+                            <small class="text-muted d-block mb-2" style="margin-top:-0.35rem;margin-left:98px;">{{ $data['count'] }} coupons · ₹{{ number_format($data['savings'], 0) }} savings</small>
                         @endforeach
                     </div>
                 @endif
